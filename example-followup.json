@@ -1,0 +1,5 @@
+{
+  "case": [
+    {"id":"s2","timestamp":"2026-01-01T09:03:00+05:30","actor":"analyst-demo","summary":"Preserved synthetic event records"}
+  ]
+}
