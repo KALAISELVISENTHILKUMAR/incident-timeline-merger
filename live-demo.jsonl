@@ -1,0 +1,4 @@
+{"event": {"account": "demo", "action": "mfa-review", "id": "a", "observed_at": "2026-01-01T10:01:00+05:30"}, "source": "auth"}
+{"event": {"event": "device-reviewed", "id": "e", "logged_at": "2026-01-01T04:30:00Z", "principal": "demo"}, "source": "endpoint"}
+{"event": {"account": "demo", "action": "mfa-review", "id": "a", "observed_at": "2026-01-01T04:31:00Z"}, "source": "auth"}
+{"event": {"actor": "analyst-demo", "id": "c", "summary": "review-recorded", "timestamp": "2026-01-01T04:35:00Z"}, "source": "case"}
